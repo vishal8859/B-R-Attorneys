@@ -1,482 +1,177 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Vishal Sharma | Portfolio</title>
-  
-  <!-- Google Font -->
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;500;700&display=swap" rel="stylesheet">  
-  <!-- Bootstrap -->
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
-  
-  <!-- Animate.css -->
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/animate.css/4.1.1/animate.min.css"/>
-  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>B&W Attorneys</title>
 
-  <style>
-    /* 🔥 Navbar Upgrade */
-    .navbar {
-      backdrop-filter: blur(10px);
-      background: rgba(0,0,0,0.6) !important;
-      border-bottom: 1px solid rgba(255,255,255,0.1);
-    }
+<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
 
-    .nav-link {
-      transition: 0.3s;
-    }
+<link rel="stylesheet" href="style.css">
 
-    .nav-link:hover {
-      color: #00bcd4 !important;
-    }
-
-    /* 🔥 Scroll Progress Bar */
-    #progressBar {
-      position: fixed;
-      top: 0;
-      left: 0;
-      height: 4px;
-      background: linear-gradient(90deg, #00bcd4, #6366f1);
-      width: 0%;
-      z-index: 9999;
-    }
-  </style>
+<style>
+body {
+  font-family: Arial, sans-serif;
+}
+</style>
 </head>
-<body data-bs-spy="scroll" data-bs-target=".navbar" data-bs-offset="70" tabindex="0">
 
-  <!-- 🔥 Scroll Progress -->
-  <div id="progressBar"></div>
+<body>
 
-  <!-- Navbar -->
-  <nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
-    <div class="container-fluid px-5">
-      <a class="navbar-brand" href="#">Vishal Sharma</a>
-      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
-        <span class="navbar-toggler-icon"></span>
-      </button>
-      <div class="collapse navbar-collapse" id="navbarNav">
-        <ul class="navbar-nav ms-auto">
-          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
-          <li class="nav-item"><a class="nav-link" href="#skills">Skills</a></li>
-          <li class="nav-item"><a class="nav-link" href="#education">Education</a></li>
-          <li class="nav-item"><a class="nav-link" href="#experience">Experience</a></li>
-          <li class="nav-item"><a class="nav-link" href="#projects">Projects</a></li>
-          <li class="nav-item"><a class="nav-link" href="#contact">Contact</a></li>
-        </ul>
-      </div>
-    </div>
-  </nav>
-
- <!-- Hero -->
-<header class="hero-section d-flex align-items-center">
-  <div class="container-fluid px-5">
-    <div class="row align-items-center">
-
-      <!-- Left Content -->
-      <div class="col-md-7 text-center text-md-start text-white">
-        <h1 class="hero-title mb-3">
-          Namasté, I'm <span class="highlight">Vishal Sharma</span>
-        </h1>
-
-        <h3 class="hero-subtitle mb-3">
-          DevOps Enthusiast | Cloud Explorer 
-        </h3>
-
-        <p class="hero-desc mb-4">
-          Aspiring DevOps Engineer focused on building scalable applications, automating workflows, and working with cloud technologies.
-        </p>
-
-        <!-- Buttons -->
-        <div class="mt-3">
-          <a href="#projects" class="btn btn-primary me-2">View Projects</a>
-          <a href="https://github.com/vishal8859" target="_blank" class="btn btn-outline-light">GitHub</a>
-        </div>
-      </div>
-
-      <!-- Right Image -->
-      <div class="col-md-5 text-center mt-4 mt-md-0">
-        <img src="images/vishal1.png" alt="Vishal Sharma" class="hero-img img-fluid">
-      </div>
-
-    </div>
-  </div>
-</header>
-
-<!-- About -->
-<section id="about" class="container py-5 reveal">
-  <h2>About Me</h2>
-
-  <p class="intro">
-    Aspiring <strong>DevOps Engineer</strong> with hands-on experience in cloud, automation, and CI/CD pipelines.
-  </p>
-
-  <div class="about-content">
-    <div class="about-text">
-      <p>
-        I build and deploy scalable applications using modern DevOps tools and practices.
-      </p>
-
-      <ul>
-        <li><strong>AWS:</strong> EC2, S3, IAM</li>
-        <li><strong>Docker:</strong> Containerization</li>
-        <li><strong>CI/CD:</strong> GitHub Actions, Jenkins</li>
-        <li><strong>Version Control:</strong> Git & GitHub</li>
-      </ul>
-
-      <p>
-        Currently working as a <strong>Research Associate</strong>, handling data workflows and collaborating with distributed teams.
-      </p>
-
-      <p>
-        Previously worked at <strong>CSIR-CEERI</strong> and <strong>Chegg</strong>, strengthening problem-solving and development skills.
-      </p>
-    </div>
-  </div>
-
-  <p class="cta">
-    🚀 Open to DevOps Opportunities
-  </p>
-</section>
-
-  <!-- Skills -->
-<section id="skills" class="bg-light py-5 reveal">
-  <div class="container-fluid px-5">
-    <h2 class="text-center mb-5" style="color: #333;" background-color: #333333;">Technical Skills</h2>
-
-    <!-- DevOps Tools -->
-    <div class="row g-4">
-      <div class="col-md-4"><div class="skill-card"><h5>⚙️ DevOps</h5><ul><li>Docker</li><li>GitHub Actions</li><li>Jenkins</li></ul></div></div>
-      <div class="col-md-4"><div class="skill-card"><h5>☁️ Cloud</h5><ul><li>AWS</li></ul></div></div>
-      <div class="col-md-4"><div class="skill-card"><h5>💻 Programming</h5><ul><li>Python</li><li>Flask</li></ul></div></div>
-      <div class="col-md-4"><div class="skill-card"><h5>🗄️ Databases</h5><ul><li>MySQL</li></ul></div></div>
-      <div class="col-md-4"><div class="skill-card"><h5>🖥️ OS & Tools</h5><ul><li>Linux</li><li>Shell Basics</li></ul></div></div>
-      <div class="col-md-4"><div class="skill-card"><h5>🌐 Web</h5><ul><li>HTML</li><li>CSS</li></ul></div></div>
-
-    </div>
-  </div>
-</section>
-
-<!-- Education -->
-<section id="education" class="container py-5 reveal">
-  <h2 class="text-center mb-5">Education</h2>
-
-  <div class="row g-4">
-
-    <!-- B.Tech -->
-    <div class="col-md-4">
-      <div class="edu-card">
-        <h5>B.Tech (CSE)</h5>
-        <h6>Arya College of Engineering & IT, Jaipur</h6>
-        <p>2019 – 2023</p>
-        <p><b>CGPA:</b> 8.52</p>
-      </div>
-    </div>
-
-    <!-- 12th -->
-    <div class="col-md-4">
-      <div class="edu-card">
-        <h5>Senior Secondary (12th - PCM)</h5>
-        <h6>D.C. Public School, Sadabad (Hathras)</h6>
-        <p>2018 – 2019</p>
-      </div>
-    </div>
-
-    <!-- 10th -->
-    <div class="col-md-4">
-      <div class="edu-card">
-        <h5>Secondary (10th)</h5>
-        <h6>R.P.M Senior Secondary School, Hathras</h6>
-        <p>2016 – 2017</p>
-      </div>
-    </div>
-
-  </div>
-</section>
-
-  <!-- Experience -->
-<section id="experience" class="container py-5 reveal">
-  <h2 class="text-center mb-5">Experience</h2>
-
-  <div class="timeline">
-
-    <!-- iMAD -->
-    <div class="timeline-item">
-      <h5>Research Associate</h5>
-      <h6>iMAD Research | Apr 2026 – Present | Noida, India</h6>
-      <ul>
-        <li>Managed and coordinated research workflows using structured digital systems</li>
-        <li>Handled and processed large datasets efficiently for analysis</li>
-        <li>Collaborated with cross-functional teams in a remote environment</li>
-        <li>Improved workflow efficiency through analytical problem-solving</li>
-      </ul>
-    </div>
-
-    <!-- CEERI -->
-    <div class="timeline-item">
-      <h5>Project Associate-I</h5>
-      <h6>CSIR-CEERI | Aug 2024 – Sep 2025 | Pilani, India</h6>
-      <ul>
-        <li>Worked on terahertz system design, testing, and hardware validation</li>
-        <li>Contributed to drone system development including embedded integration</li>
-        <li>Developed Python scripts for automation, testing, and data processing</li>
-        <li>Built IoT-based systems integrating sensors with cloud platforms</li>
-        <li>Worked extensively in Linux environment for debugging and execution</li>
-        <li>Collaborated on system optimization and performance improvements</li>
-      </ul>
-    </div>
-
-    <!-- Chegg -->
-    <div class="timeline-item">
-      <h5>Subject Matter Expert</h5>
-      <h6>Chegg India | Mar 2023 – Jul 2024 | Remote</h6>
-      <ul>
-        <li>Solved 1000+ Computer Science and programming problems</li>
-        <li>Strengthened debugging and analytical problem-solving skills</li>
-        <li>Delivered accurate solutions under strict time constraints</li>
-        <li>Explained complex technical concepts in a clear and structured manner</li>
-      </ul>
-    </div>
-
-    <!-- Celebal -->
-    <div class="timeline-item">
-      <h5>DevOps Intern</h5>
-      <h6>Celebal Technologies | Internship</h6>
-      <ul>
-        <li>Worked on CI/CD pipelines using Jenkins and GitHub Actions</li>
-        <li>Containerized applications using Docker</li>
-        <li>Gained hands-on experience with Microsoft Azure services</li>
-      </ul>
-    </div>
-
-  </div>
-</section>
-
-  <!-- Projects -->
-<section id="projects" class="bg-light py-5 reveal">
-  <div class="container-fluid px-5">
-    <h2 class="text-center mb-5" style="background-color: #6366f1;">Projects</h2>
-
-    <div class="row g-4">
-
-      <!-- Project 1 -->
-      <div class="col-md-6">
-        <div class="card project-card h-100 shadow-sm">
-          <div class="card-body">
-            <h5 class="card-title">Dockerized Full-Stack Application</h5>
-            <p class="card-text">
-              Built a full-stack application with frontend and Flask backend, fully containerized using Docker.
-            </p>
-
-            <ul>
-              <li>Containerized services using Docker & Docker Compose</li>
-              <li>Integrated backend APIs with frontend</li>
-              <li>Improved deployment consistency across environments</li>
-            </ul>
-
-            <p class="tech-stack"><b>Tech:</b> Docker, Flask, Node.js</p>
-
-            <a href="https://github.com/vishal8859" target="_blank" class="btn btn-primary btn-sm">
-              View Code
-            </a>
-          </div>
-        </div>
-      </div>
-
-      <!-- Project 2 -->
-      <div class="col-md-6">
-        <div class="card project-card h-100 shadow-sm">
-          <div class="card-body">
-            <h5 class="card-title">Smart Parking System (IoT + LoRa)</h5>
-            <p class="card-text">
-              Developed a smart parking solution with IoT integration for real-time slot booking.
-            </p>
-
-            <ul>
-              <li>Integrated LoRa-based hardware modules</li>
-              <li>Built web interface for booking slots</li>
-              <li>Enabled real-time data monitoring</li>
-            </ul>
-
-            <p class="tech-stack"><b>Tech:</b> IoT, LoRa, Web App</p>
-
-            <a href="https://github.com/vishal8859" target="_blank" class="btn btn-primary btn-sm">
-              View Code
-            </a>
-          </div>
-        </div>
-      </div>
-      <div class="col-md-6">
-  <div class="card project-card h-100 shadow-sm">
-    <div class="card-body">
-      <h5 class="card-title">ESP8266 IoT Control App (Flutter)</h5>
-
-      <p class="card-text">
-        Developed a mobile application to remotely control microcontroller-based devices using ESP8266 over Wi-Fi.
-      </p>
-
-      <ul>
-        <li>Built cross-platform mobile app using Flutter</li>
-        <li>Integrated ESP8266 microcontroller for real-time device control</li>
-        <li>Used HTTP/Wi-Fi communication to send commands to hardware</li>
-        <li>Enabled remote control of GPIO devices (LEDs, appliances)</li>
-        <li>Worked with embedded systems + mobile app integration</li>
-      </ul>
-
-      <p class="tech-stack"><b>Tech:</b> Flutter, ESP8266, IoT, Wi-Fi, Embedded Systems</p>
-
-      <a href="https://github.com/vishal8859/esp8266_flutter_app" target="_blank" 
-         class="btn btn-primary btn-sm">
-        View Code
-      </a>
-    </div>
+<!-- 🔴 DISCLAIMER PAGE -->
+<div id="disclaimerPage">
+  <div>
+    <h2>Disclaimer</h2>
+    <p>
+      The Bar Council of India does not permit advertisement or solicitation by advocates...
+      This website is only for informational purposes.
+    </p>
+    <button class="btn btn-light mt-3" onclick="enterSite()">I Accept & Proceed</button>
   </div>
 </div>
 
-      <!-- Project 3 (DevOps Focus - VERY IMPORTANT) -->
-      <div class="col-md-6">
-        <div class="card project-card h-100 shadow-sm">
-          <div class="card-body">
-            <h5 class="card-title">CI/CD Pipeline Project</h5>
-            <p class="card-text">
-              Implemented automated CI/CD pipeline for application deployment.
-            </p>
+<!-- 🔴 NAVBAR -->
+<nav class="navbar navbar-expand-lg navbar-dark bg-dark fixed-top">
+  <div class="container">
+    <a class="navbar-brand" href="#">B&W Attorneys</a>
+    <div class="collapse navbar-collapse">
+      <ul class="navbar-nav ms-auto">
+        <li class="nav-item"><a class="nav-link" href="#">HOME</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">ABOUT US</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">PRACTICE AREAS</a></li>
+        <li class="nav-item"><a class="nav-link" href="internship.html">INTERNSHIP</a></li>
+        <li class="nav-item"><a class="nav-link" href="#">CONTACT US</a></li>
+      </ul>
+    </div>
+  </div>
+</nav>
 
-            <ul>
-              <li>Automated build and deployment using GitHub Actions</li>
-              <li>Integrated Docker for container-based deployment</li>
-              <li>Reduced manual deployment effort</li>
-            </ul>
+<!-- 🔴 HERO -->
+<section class="hero">
+  
+  <!-- Left Image -->
+  <img src="images/aditya.jpeg" class="side-img left-img">
 
-            <p class="tech-stack"><b>Tech:</b> GitHub Actions, Docker</p>
+  <!-- Right Image -->
+  <img src="images/ankur.jpeg" class="side-img right-img">
 
-            <a href="https://github.com/vishal8859" target="_blank" class="btn btn-primary btn-sm">
-              View Code
-            </a>
-          </div>
-        </div>
-      </div>
+  <!-- Center Content -->
+  <div class="hero-content">
+    <h1>B&W Attorneys</h1>
+    <p>No Grey Areas. Only Justice</p>
+  </div>
 
-      <!-- Project 4 -->
-      <div class="col-md-6">
-        <div class="card project-card h-100 shadow-sm">
-          <div class="card-body">
-            <h5 class="card-title">Python Automation Scripts</h5>
-            <p class="card-text">
-              Developed automation scripts for data processing and system tasks.
-            </p>
+</section>
 
-            <ul>
-              <li>Automated repetitive tasks using Python</li>
-              <li>Improved efficiency in data handling</li>
-              <li>Worked with file systems and basic Linux commands</li>
-            </ul>
+<!-- 🔴 FOUNDERS -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Founder’s Desk</h2>
 
-            <p class="tech-stack"><b>Tech:</b> Python, Linux</p>
+  <div class="row">
+    <div class="col-md-6 founder-card">
+      <img src="images/ankur.jpeg" class="img-fluid">
+      <h5>Ankur</h5>
+      <p>Message from founder...</p>
+    </div>
 
-            <a href="https://github.com/vishal8859" target="_blank" class="btn btn-primary btn-sm">
-              View Code
-            </a>
-          </div>
-        </div>
-      </div>
-
+    <div class="col-md-6 founder-card">
+      <img src="images/aditya.jpeg" class="img-fluid">
+      <h5>Aditya</h5>
+      <p>Message from founder...</p>
     </div>
   </div>
 </section>
 
-  <!-- Contact -->
-<section id="contact" class="bg-dark text-white py-4 reveal">
-  <div class="container text-center">
+<!-- 🔴 PRACTICE AREAS -->
+<section class="container py-5">
+  <h2 class="text-center mb-4">Practice Areas</h2>
 
-    <h4 class="mb-3">Contact</h4>
+  <div class="row g-3">
 
-    <!-- Horizontal Contact Info -->
-    <div class="contact-info d-flex flex-wrap justify-content-center gap-4 mb-3">
-      <span>Email: vs906000@gmail.com</span>
-      <span>Phone: +91-8859291348</span>
-
-      <a href="https://www.linkedin.com/in/vishal-sharma-3927771a0/" target="_blank">LinkedIn</a>
-      <a href="https://github.com/vishal8859" target="_blank">GitHub</a>
-      <a href="https://www.instagram.com/vishalsharma8425/" target="_blank">Instagram</a>
+    <div class="col-md-4 practice-card">
+      <h5>Constitutional Law</h5>
+      <small>(Writ Petitions, SLPs, Transfer Petitions)</small>
     </div>
 
-    <!-- Button -->
-    <button class="btn btn-primary" onclick="toggleForm()">Get In Touch</button>
-
-    <!-- Hidden Form -->
-    <div id="contactForm" class="mt-4" style="display: none;">
-      <form>
-        <div class="mb-2">
-          <input type="text" class="form-control" placeholder="Your Name" required>
-        </div>
-
-        <div class="mb-2">
-          <input type="email" class="form-control" placeholder="Your Email" required>
-        </div>
-
-        <div class="mb-2">
-          <textarea class="form-control" rows="3" placeholder="Your Message" required></textarea>
-        </div>
-
-        <button type="submit" class="btn btn-success w-100">Send Message</button>
-      </form>
-    </div>
+    <div class="col-md-4 practice-card"><h5>Criminal Law</h5></div>
+    <div class="col-md-4 practice-card"><h5>Civil Law</h5></div>
+    <div class="col-md-4 practice-card"><h5>Family Law</h5></div>
+    <div class="col-md-4 practice-card"><h5>Labour Law</h5></div>
+    <div class="col-md-4 practice-card"><h5>Cyber Law</h5></div>
+    <div class="col-md-4 practice-card"><h5>Negotiable Instruments Act</h5></div>
 
   </div>
 </section>
 
+<!-- 🔴 INTERNSHIP CTA -->
+<section id="internship" class="container text-center py-5">
+  <h2 class="mb-3">Internship Opportunities</h2>
 
-  <!-- Smooth Scroll + Reveal -->
-  <!-- Scripts -->
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
- 
-  <script>
-    // Scroll Progress
-  window.onscroll = function () {
-    let winScroll = document.body.scrollTop || document.documentElement.scrollTop;
-    let height = document.documentElement.scrollHeight - document.documentElement.clientHeight;
-    let scrolled = (winScroll / height) * 100;
-    document.getElementById("progressBar").style.width = scrolled + "%";
-  };
-    // Smooth scroll
-    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-      anchor.addEventListener('click', function(e) {
-        e.preventDefault();
-        document.querySelector(this.getAttribute('href')).scrollIntoView({
-          behavior: 'smooth'
-        });
-      });
-    });
-    
+  <p style="color:#bbb; max-width:600px; margin:auto;">
+We invite motivated law students to apply for internship opportunities
+and gain hands-on experience in legal practice.
+</p>
 
-    // Reveal on scroll
-    const reveals = document.querySelectorAll('.reveal');
-    window.addEventListener('scroll', () => {
-      for (let i = 0; i < reveals.length; i++) {
-        const windowHeight = window.innerHeight;
-        const revealTop = reveals[i].getBoundingClientRect().top;
-        const revealPoint = 150;
-        if (revealTop < windowHeight - revealPoint) {
-          reveals[i].classList.add('animate__animated', 'animate__fadeInUp');
-        }
-      }
-    });
-  </script>
+  <a href="internship.html" class="btn btn-light px-5">
+    I’m Interested
+  </a>
+</section>
 
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
-  <script>
-  function toggleForm() {
-    const form = document.getElementById("contactForm");
-    form.style.display = (form.style.display === "none") ? "block" : "none";
-  }
-</script>
-<script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+<!-- 🔴 CONTACT -->
+<section id="contact" class="bg-dark text-white py-5">
+  <div class="container">
+    <h2 class="text-center mb-4">Contact Us</h2>
+
+    <form class="row g-3">
+
+      <div class="col-md-6">
+        <input type="text" class="form-control" placeholder="Name" required>
+      </div>
+
+      <div class="col-md-6">
+        <input type="tel" class="form-control" placeholder="Phone Number" required>
+      </div>
+
+      <div class="col-md-6">
+        <input type="email" class="form-control" placeholder="Email" required>
+      </div>
+
+      <div class="col-md-12">
+        <textarea class="form-control" rows="4" placeholder="Your Query" required></textarea>
+      </div>
+
+      <div class="col-12 text-center">
+        <button class="btn btn-light px-5">Send Message</button>
+      </div>
+
+    </form>
+  </div>
+</section>
+
+<!-- 🔴 FOOTER -->
+<footer>
+  <div class="container d-flex flex-column flex-md-row justify-content-between">
+
+    <div>
+      <h5>B&W Attorneys</h5>
+      <p>No Grey Areas. Only Justice</p>
+    </div>
+
+    <div>
+      <h6>Contact Us</h6>
+      <p>Address: TF, 74, Girdhar Enclave, Sahibabad, Ghaziabad - 201005</p>
+      <p>Phone: (To be added)</p>
+      <p>Email: (To be added)</p>
+    </div>
+
+  </div>
+</footer>
+
 <script>
-  AOS.init({
-    duration: 1000,
-    once: false
-  });
+function enterSite() {
+  document.getElementById("disclaimerPage").style.display = "none";
+}
 </script>
+
 </body>
 </html>
